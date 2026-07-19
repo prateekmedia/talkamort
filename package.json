@@ -1,0 +1,30 @@
+{
+  "name": "talkamort",
+  "version": "0.1.0",
+  "description": "A tiny, infinite text adventure powered by the Codex SDK.",
+  "type": "module",
+  "bin": {
+    "talkamort": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "start": "node dist/cli.js",
+    "test": "node --import tsx --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@openai/codex-sdk": "^0.144.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
